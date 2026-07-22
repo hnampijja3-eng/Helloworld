@@ -1,0 +1,88 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width,initial-scale=1')
+    title Oyera Bay Service Dashboard
+    link(rel='stylesheet' href='style.css')
+    link(href='https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap' rel='stylesheet')
+  body
+    .dashboard-container
+      aside.sidebar
+        .logo
+          h2 Oyera Bay
+        nav.nav-links
+          a.active(href='#') Dashboard
+          a(href='#') Services
+          a(href='#') Bookings
+          a(href='#') Analytics
+          a(href='#') Customers
+          a(href='#') Settings
+      main.main-content
+        header.top-header
+          .search-bar
+            input(type='text' placeholder='Search services, tracking IDs...')
+          .user-profile
+            span.notification-icon 🔔
+            .profile-info
+              h4 Alex Mercer
+              p Dashboard Admin
+        section.overview-cards
+          .card.bg-blue
+            h3 Total Bookings
+            p.card-number 1,248
+            span.card-trend.text-green ↑ 12% this week
+          .card.bg-purple
+            h3 Active Services
+            p.card-number 84
+            span.card-trend.text-purple In progress
+          .card.bg-green
+            h3 Revenue
+            p.card-number $24,150
+            span.card-trend.text-green ↑ 8% vs last month
+          .card.bg-orange
+            h3 Pending Tasks
+            p.card-number 12
+            span.card-trend.text-orange Requires action
+        section.table-section
+          .table-header
+            h3 Recent Service Requests
+            button.btn-primary View All
+          .table-container
+            table
+              thead
+                tr
+                  th Customer Name
+                  th Service Type
+                  th Date Requested
+                  th Status
+                  th Amount
+              tbody
+                tr
+                  td Sarah Jenkins
+                  td Bay Maintenance
+                  td June 08, 2026
+                  td
+                    span.status.status-completed Completed
+                  td $350.00
+                tr
+                  td David Miller
+                  td Engine Diagnostics
+                  td June 08, 2026
+                  td
+                    span.status.status-pending Pending
+                  td $120.00
+                tr
+                  td Elena Rostova
+                  td Hull Cleaning
+                  td June 07, 2026
+                  td
+                    span.status.status-progress In Progress
+                  td $480.00
+                tr
+                  td Marcus Vance
+                  td Electrical Repair
+                  td June 05, 2026
+                  td
+                    span.status.status-completed Completed
+                  td $210.00

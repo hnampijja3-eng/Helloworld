@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oyera - Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans">
+    <div class="flex h-screen">
+        <!-- Sidebar -->
+        <aside class="w-64 bg-gray-800 border-r border-gray-700 p-6 flex flex-col justify-between">
+            <div>
+                <h1 class="text-2xl font-bold text-indigo-400 tracking-wide mb-8">OYERA</h1>
+                <nav class="space-y-3">
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2.5 bg-indigo-600 text-white rounded-lg font-medium transition">
+                        <span>📊</span> <span>Dashboard</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2.5 text-gray-400 hover:bg-gray-700 hover:text-white rounded-lg transition">
+                        <span>⚙️</span> <span>Service Bays</span>
+                    </a>
+                    <a href="#" class="flex items-center space-x-3 px-4 py-2.5 text-gray-400 hover:bg-gray-700 hover:text-white rounded-lg transition">
+                        <span>📦</span> <span>Stock/Inventory</span>
+                    </a>
+                </nav>
+            </div>
+            <div class="border-t border-gray-700 pt-4 text-sm text-gray-400">
+                Logged in as <span class="text-white font-medium">Operator</span>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="flex-1 flex flex-col overflow-y-auto">
+            <!-- Top Navbar -->
+            <header class="bg-gray-800 border-b border-gray-700 px-8 py-4 flex justify-between items-center">
+                <h2 class="text-xl font-semibold">Service Bay Control</h2>
+                <div class="flex items-center space-x-4">
+                    <button class="bg-indigo-600 hover:bg-indigo-700 px-4 py-2 rounded-lg text-sm font-medium transition">
+                        + New Job Card
+                    </button>
+                </div>
+            </header>
+
+            <!-- Dashboard Grid -->
+            <div class="p-8 space-y-8">
+                <!-- Metrics -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="bg-gray-800 border border-gray-700 p-6 rounded-xl">
+                        <p class="text-gray-400 text-sm font-medium">Active Bays</p>
+                        <p class="text-3xl font-bold mt-2 text-green-400">4 / 6</p>
+                    </div>
+                    <div class="bg-gray-800 border border-gray-700 p-6 rounded-xl">
+                        <p class="text-gray-400 text-sm font-medium">Low Stock Items</p>
+                        <p class="text-3xl font-bold mt-2 text-amber-400">12</p>
+                    </div>
+                    <div class="bg-gray-800 border border-gray-700 p-6 rounded-xl">
+                        <p class="text-gray-400 text-sm font-medium">Completed Today</p>
+                        <p class="text-3xl font-bold mt-2 text-indigo-400">8 Vehicles</p>
+                    </div>
+                </div>
+
+                <!-- Bay Status Tracking Matrix -->
+                <div class="bg-gray-800 border border-gray-700 rounded-xl overflow-hidden">
+                    <div class="p-6 border-b border-gray-700 flex justify-between items-center">
+                        <h3 class="font-semibold text-lg">Bay Real-Time Monitor</h3>
+                        <span class="px-2 py-1 text-xs bg-gray-700 rounded text-gray-300">Auto-refreshing</span>
+                    </div>
+                    <div class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <!-- Bay 1 (Occupied) -->
+                        <div class="bg-gray-900 p-5 rounded-lg border-l-4 border-amber-500">
+                            <div class="flex justify-between items-start mb-3">
+                                <h4 class="font-bold">Bay 01</h4>
+                                <span class="px-2 py-0.5 text-xs rounded bg-amber-900/40 text-amber-400 font-medium">In Progress</span>
+                            </div>
+                            <p class="text-sm text-gray-300">Reg: UBL 420X</p>
+                            <p class="text-xs text-gray-500 mt-1">Job: Full Engine Service</p>
+                        </div>
+                        <!-- Bay 2 (Available) -->
+                        <div class="bg-gray-900 p-5 rounded-lg border-l-4 border-green-500">
+                            <div class="flex justify-between items-start mb-3">
+                                <h4 class="font-bold">Bay 02</h4>
+                                <span class="px-2 py-0.5 text-xs rounded bg-green-900/40 text-green-400 font-medium">Available</span>
+                            </div>
+                            <p class="text-sm text-gray-400 italic">Ready for assignment</p>
+                        </div>
+                        <!-- Bay 3 (Occupied) -->
+                        <div class="bg-gray-900 p-5 rounded-lg border-l-4 border-red-500">
+                            <div class="flex justify-between items-start mb-3">
+                                <h4 class="font-bold">Bay 03</h4>
+                                <span class="px-2 py-0.5 text-xs rounded bg-red-900/40 text-red-400 font-medium">Delayed</span>
+                            </div>
+                            <p class="text-sm text-gray-300">Reg: UBM 881P</p>
+                            <p class="text-xs text-amber-400 mt-1">⚠️ Awaiting Brake Pad Stock</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

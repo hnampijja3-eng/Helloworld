@@ -1,0 +1,36 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width,initial-scale=1')
+    title Oyera - Create Account
+    script(src='https://cdn.tailwindcss.com')
+  body.bg-gray-900.text-gray-100.font-sans.min-h-screen.flex.items-center.justify-center.p-4
+    .bg-gray-800.border.border-gray-700.rounded-xl.p-8.w-full.max-w-md.shadow-2xl
+      .text-center.mb-6
+        h1.text-3xl.font-bold.text-indigo-400.tracking-wide OYERA
+        p.text-gray-400.text-sm.mt-2 Create an operator or admin account
+      form.space-y-5
+        div
+          label.block.text-sm.font-medium.text-gray-300.mb-1 Full Name
+          input.w-full.bg-gray-900.border.border-gray-700.rounded-lg.px-4.py-2.5.text-white.placeholder-gray-500.focus:outline-none.focus:border-indigo-500.transition(type='text' placeholder='John Doe')
+        div
+          label.block.text-sm.font-medium.text-gray-300.mb-1 Email Address
+          input.w-full.bg-gray-900.border.border-gray-700.rounded-lg.px-4.py-2.5.text-white.placeholder-gray-500.focus:outline-none.focus:border-indigo-500.transition(type='email' placeholder='name@company.com')
+        div
+          label.block.text-sm.font-medium.text-gray-300.mb-1 System Role
+          select.w-full.bg-gray-900.border.border-gray-700.rounded-lg.px-4.py-2.5.text-white.focus:outline-none.focus:border-indigo-500.transition
+            option(value='operator') Bay Operator / Technician
+            option(value='cashier') Customer Service Cashier
+            option(value='manager') Shop Manager / Team Leader
+        div
+          label.block.text-sm.font-medium.text-gray-300.mb-1 Password
+          input.w-full.bg-gray-900.border.border-gray-700.rounded-lg.px-4.py-2.5.text-white.placeholder-gray-500.focus:outline-none.focus:border-indigo-500.transition(type='password' placeholder='••••••••')
+        button.w-full.bg-indigo-600.hover:bg-indigo-700.text-white.font-medium.py-2.5.rounded-lg.transition.mt-2(type='submit').
+          
+          Register Account
+          
+      .text-center.mt-6.text-sm.text-gray-400
+        | 
+Already have an account? 
+        a.text-indigo-400.hover:underline(href='#') Log in

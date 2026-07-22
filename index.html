@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oyera Bay Service Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+
+<body>
+
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Oyera Bay</h2>
+            </div>
+            <nav class="nav-links">
+                <a href="#" class="active">Dashboard</a>
+                <a href="#">Services</a>
+                <a href="#">Bookings</a>
+                <a href="#">Analytics</a>
+                <a href="#">Customers</a>
+                <a href="#">Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search services, tracking IDs...">
+                </div>
+                <div class="user-profile">
+                    <span class="notification-icon">🔔</span>
+                    <div class="profile-info">
+                        <h4>Alex Mercer</h4>
+                        <p>Dashboard Admin</p>
+                    </div>
+                </div>
+            </header>
+
+            <section class="overview-cards">
+                <div class="card bg-blue">
+                    <h3>Total Bookings</h3>
+                    <p class="card-number">1,248</p>
+                    <span class="card-trend text-green">↑ 12% this week</span>
+                </div>
+                <div class="card bg-purple">
+                    <h3>Active Services</h3>
+                    <p class="card-number">84</p>
+                    <span class="card-trend text-purple">In progress</span>
+                </div>
+                <div class="card bg-green">
+                    <h3>Revenue</h3>
+                    <p class="card-number">$24,150</p>
+                    <span class="card-trend text-green">↑ 8% vs last month</span>
+                </div>
+                <div class="card bg-orange">
+                    <h3>Pending Tasks</h3>
+                    <p class="card-number">12</p>
+                    <span class="card-trend text-orange">Requires action</span>
+                </div>
+            </section>
+
+            <section class="table-section">
+                <div class="table-header">
+                    <h3>Recent Service Requests</h3>
+                    <button class="btn-primary">View All</button>
+                </div>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Customer Name</th>
+                                <th>Service Type</th>
+                                <th>Date Requested</th>
+                                <th>Status</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Sarah Jenkins</td>
+                                <td>Bay Maintenance</td>
+                                <td>June 08, 2026</td>
+                                <td><span class="status status-completed">Completed</span></td>
+                                <td>$350.00</td>
+                            </tr>
+                            <tr>
+                                <td>David Miller</td>
+                                <td>Engine Diagnostics</td>
+                                <td>June 08, 2026</td>
+                                <td><span class="status status-pending">Pending</span></td>
+                                <td>$120.00</td>
+                            </tr>
+                            <tr>
+                                <td>Elena Rostova</td>
+                                <td>Hull Cleaning</td>
+                                <td>June 07, 2026</td>
+                                <td><span class="status status-progress">In Progress</span></td>
+                                <td>$480.00</td>
+                            </tr>
+                            <tr>
+                                <td>Marcus Vance</td>
+                                <td>Electrical Repair</td>
+                                <td>June 05, 2026</td>
+                                <td><span class="status status-completed">Completed</span></td>
+                                <td>$210.00</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>

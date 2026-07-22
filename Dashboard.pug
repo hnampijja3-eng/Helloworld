@@ -1,0 +1,79 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport' content='width=device-width,initial-scale=1')
+    title Oyera - Dashboard
+    script(src='https://cdn.tailwindcss.com')
+  body.bg-gray-900.text-gray-100.font-sans
+    .flex.h-screen
+      //  Sidebar 
+      aside.w-64.bg-gray-800.border-r.border-gray-700.p-6.flex.flex-col.justify-between
+        div
+          h1.text-2xl.font-bold.text-indigo-400.tracking-wide.mb-8 OYERA
+          nav.space-y-3
+            a.flex.items-center.space-x-3.px-4.py-2.5.bg-indigo-600.text-white.rounded-lg.font-medium.transition(href='#')
+              span 📊
+              |  
+              span Dashboard
+            a.flex.items-center.space-x-3.px-4.py-2.5.text-gray-400.hover:bg-gray-700.hover:text-white.rounded-lg.transition(href='#')
+              span ⚙️
+              |  
+              span Service Bays
+            a.flex.items-center.space-x-3.px-4.py-2.5.text-gray-400.hover:bg-gray-700.hover:text-white.rounded-lg.transition(href='#')
+              span 📦
+              |  
+              span Stock/Inventory
+        .border-t.border-gray-700.pt-4.text-sm.text-gray-400
+          | 
+Logged in as 
+          span.text-white.font-medium Operator
+      //  Main Content Area 
+      main.flex-1.flex.flex-col.overflow-y-auto
+        //  Top Navbar 
+        header.bg-gray-800.border-b.border-gray-700.px-8.py-4.flex.justify-between.items-center
+          h2.text-xl.font-semibold Service Bay Control
+          .flex.items-center.space-x-4
+            button.bg-indigo-600.hover:bg-indigo-700.px-4.py-2.rounded-lg.text-sm.font-medium.transition.
+              
+              + New Job Card
+              
+        //  Dashboard Grid 
+        .p-8.space-y-8
+          //  Metrics 
+          .grid.grid-cols-1.md:grid-cols-3.gap-6
+            .bg-gray-800.border.border-gray-700.p-6.rounded-xl
+              p.text-gray-400.text-sm.font-medium Active Bays
+              p.text-3xl.font-bold.mt-2.text-green-400 4 / 6
+            .bg-gray-800.border.border-gray-700.p-6.rounded-xl
+              p.text-gray-400.text-sm.font-medium Low Stock Items
+              p.text-3xl.font-bold.mt-2.text-amber-400 12
+            .bg-gray-800.border.border-gray-700.p-6.rounded-xl
+              p.text-gray-400.text-sm.font-medium Completed Today
+              p.text-3xl.font-bold.mt-2.text-indigo-400 8 Vehicles
+          //  Bay Status Tracking Matrix 
+          .bg-gray-800.border.border-gray-700.rounded-xl.overflow-hidden
+            .p-6.border-b.border-gray-700.flex.justify-between.items-center
+              h3.font-semibold.text-lg Bay Real-Time Monitor
+              span.px-2.py-1.text-xs.bg-gray-700.rounded.text-gray-300 Auto-refreshing
+            .p-6.grid.grid-cols-1.md:grid-cols-2.lg:grid-cols-3.gap-6
+              //  Bay 1 (Occupied) 
+              .bg-gray-900.p-5.rounded-lg.border-l-4.border-amber-500
+                .flex.justify-between.items-start.mb-3
+                  h4.font-bold Bay 01
+                  span.px-2.py-0.5.text-xs.rounded.bg-amber-900/40.text-amber-400.font-medium In Progress
+                p.text-sm.text-gray-300 Reg: UBL 420X
+                p.text-xs.text-gray-500.mt-1 Job: Full Engine Service
+              //  Bay 2 (Available) 
+              .bg-gray-900.p-5.rounded-lg.border-l-4.border-green-500
+                .flex.justify-between.items-start.mb-3
+                  h4.font-bold Bay 02
+                  span.px-2.py-0.5.text-xs.rounded.bg-green-900/40.text-green-400.font-medium Available
+                p.text-sm.text-gray-400.italic Ready for assignment
+              //  Bay 3 (Occupied) 
+              .bg-gray-900.p-5.rounded-lg.border-l-4.border-red-500
+                .flex.justify-between.items-start.mb-3
+                  h4.font-bold Bay 03
+                  span.px-2.py-0.5.text-xs.rounded.bg-red-900/40.text-red-400.font-medium Delayed
+                p.text-sm.text-gray-300 Reg: UBM 881P
+                p.text-xs.text-amber-400.mt-1 ⚠️ Awaiting Brake Pad Stock
